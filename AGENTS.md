@@ -10,15 +10,26 @@ The framework documentation is the source of truth for what this package does:
 - Architecture: https://ai.itkamianets.com/docs/architecture
 - Security: https://ai.itkamianets.com/docs/security
 
-Status: initialized. `src/index.ts` only exports `packageName`; the planned API is in `README.md`.
+Status: 0.1.0. `firebaseTools()` with Firestore, Authentication, Realtime Database and Cloud Storage tools,
+read-only mode and allow lists work, tested against in-memory fakes (`test/fakes.js`). Not yet tried against
+a real Firebase project or the emulators.
+
+## Source map
+
+| File | What it holds |
+|---|---|
+| `src/tools.ts` | `firebaseTools()`: options, every tool, read-only filtering, allow list checks. |
+| `src/app.ts` | `resolveApp()` (existing app or a named `ai-firebase` app) and the lazy Admin SDK services. |
+| `src/services.ts` | The small Admin SDK surface the tools use; fakes and `options.instances` implement it. |
+| `src/util.ts` | Path segments and allow lists, `insideCwd` (local paths, symlinks), compact JSON output with truncation, error redaction. |
 
 ## Stack and commands
 
 - Node.js 24 LTS, TypeScript 7, ESM only, as few runtime dependencies as possible.
 - `npm test` builds `src/` to `dist/` and runs `node --test` on `test/**/*.test.js`. Tests import from `dist/`.
 - CI (`.github/workflows/ci.yml`) runs `npm test` on every push to `master` and on pull requests.
-- Release: set `version` in `package.json`, push an annotated tag `vX.Y.Z`, create a GitHub release with
-  notes. `.github/workflows/publish.yml` publishes to npm with provenance when the `NPM_TOKEN` secret exists.
+- Do not publish, tag or create releases: the owner releases. `ai-core` comes from `github:IT-Kamianets/ai-core`.
+- Check `firebase-admin` APIs in its current docs before changing calls to the SDK.
 
 ## Framework rules
 
@@ -34,13 +45,17 @@ Status: initialized. `src/index.ts` only exports `packageName`; the planned API 
 - Credentials stay on the agent host, and tools never return secrets to the model or to apps.
 - Grant the narrowest access: limit services and collections, and prefer read-only unless writing is needed.
 - Writes and deletes are privileged actions that the user approves.
+- Reads declare `['read']`, writes `['write']`, deletes `['delete']`; write and delete tools have a `summary`.
+  A tool that changes Firebase is hidden when `readOnly` is on.
+- Tests never touch the network or a real project: inject fakes through `options.instances`.
+- Local files only inside the agent's `cwd` (`insideCwd`); never return user password hashes or credentials.
 
 ## Next steps
 
-- Firestore tools.
-- Authentication tools.
-- Cloud Storage tools, then Realtime Database tools.
-- Read-only mode and permissions per collection.
+- Try the tools against the Firebase emulators and a real project.
+- Firestore collection group queries and pagination with cursors.
+- Per-collection access levels (read in one collection, write in another).
+- A size limit for Storage downloads and Realtime Database reads (shallow reads through REST).
 
 ## Writing and commits
 
