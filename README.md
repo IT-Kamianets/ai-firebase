@@ -17,18 +17,18 @@ the official [`firebase-admin`](https://github.com/firebase/firebase-admin-node)
 Not on npm yet. Depend on the repository:
 
 ```bash
-npm install github:IT-Kamianets/ai-firebase
+npm install @wawjs/ai-firebase
 ```
 
-Requires Node.js 24 and [`ai-core`](https://github.com/IT-Kamianets/ai-core). Runtime dependencies:
+Requires Node.js 24 and [`@wawjs/ai-core`](https://github.com/IT-Kamianets/ai-core). Runtime dependencies:
 `ai-core` and `firebase-admin`.
 
 ## Use it
 
 ```ts
-import { createAgent } from 'ai-core';
-import { ollama } from 'ai-ollama';
-import { firebaseTools } from 'ai-firebase';
+import { createAgent } from '@wawjs/ai-core';
+import { ollama } from '@wawjs/ai-ollama';
+import { firebaseTools } from '@wawjs/ai-firebase';
 
 const agent = createAgent({
 	name: 'my-agent',

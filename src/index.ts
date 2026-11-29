@@ -5,7 +5,7 @@
  */
 
 /** The npm name of this package. */
-export const packageName = 'ai-firebase';
+export const packageName = '@wawjs/ai-firebase';
 
 export { firebaseTools, type FirebaseService, type FirebaseToolsOptions } from './tools.js';
 export { resolveApp, type AppOptions, type FirebaseCredentials } from './app.js';

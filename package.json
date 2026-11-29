@@ -1,5 +1,5 @@
 {
-  "name": "ai-firebase",
+  "name": "@wawjs/ai-firebase",
   "version": "0.1.0",
   "description": "Firebase tools: Authentication, Firestore, Realtime Database and Cloud Storage.",
   "license": "MIT",
@@ -39,8 +39,7 @@
     "ai-itkp"
   ],
   "publishConfig": {
-    "access": "public",
-    "provenance": true
+    "access": "public"
   },
   "scripts": {
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
@@ -54,7 +53,7 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "ai-core": "github:IT-Kamianets/ai-core",
+    "@wawjs/ai-core": "^0.3.0",
     "firebase-admin": "^14.5.1"
   }
 }

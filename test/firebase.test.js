@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import { mkdtemp, mkdir, readFile, rm, symlink, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { createAgent } from 'ai-core';
-import { scriptedProvider, textStep, toolStep } from 'ai-core/testing';
+import { createAgent } from '@wawjs/ai-core';
+import { scriptedProvider, textStep, toolStep } from '@wawjs/ai-core/testing';
 import { firebaseTools } from '../dist/index.js';
 import { fakeAuth, fakeBucket, fakeDatabase, fakeFirestore } from './fakes.js';
 

@@ -1,6 +1,6 @@
 import { realpath } from 'node:fs/promises';
 import { dirname, isAbsolute, relative, resolve, sep } from 'node:path';
-import type { ToolOutput } from 'ai-core';
+import type { ToolOutput } from '@wawjs/ai-core';
 
 /** Splits a Firestore or Realtime Database path into segments, refusing empty and dot segments. */
 export function segments(path: string): string[] {

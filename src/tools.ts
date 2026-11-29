@@ -1,6 +1,6 @@
 import { mkdir, stat } from 'node:fs/promises';
 import { basename, dirname } from 'node:path';
-import { defineTool, type Tool, type ToolDefinition } from 'ai-core';
+import { defineTool, type Tool, type ToolDefinition } from '@wawjs/ai-core';
 import { lazyServices, type AppOptions } from './app.js';
 import type { FirebaseServices, UserLike } from './services.js';
 import { allowedPath, allowedPrefix, failure, insideCwd, output, refused, segments } from './util.js';
