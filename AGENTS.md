@@ -10,7 +10,7 @@ The framework documentation is the source of truth for what this package does:
 - Architecture: https://ai.itkamianets.com/docs/architecture
 - Security: https://ai.itkamianets.com/docs/security
 
-Status: 0.1.0. `firebaseTools()` with Firestore, Authentication, Realtime Database and Cloud Storage tools,
+Status: 0.1.1 (on npm as `@wawjs/ai-firebase`). `firebaseTools()` with Firestore, Authentication, Realtime Database and Cloud Storage tools,
 read-only mode and allow lists work, tested against in-memory fakes (`test/fakes.js`). Not yet tried against
 a real Firebase project or the emulators.
 

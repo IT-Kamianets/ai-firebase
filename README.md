@@ -4,9 +4,9 @@ Firebase tools for the [IT Kamianets AI Framework](https://ai.itkamianets.com) (
 Firestore, Realtime Database and Cloud Storage. Layer **Integrations**.
 Package page: https://ai.itkamianets.com/packages/ai-firebase
 
-> Status: **0.1.0**. Firestore, Authentication, Realtime Database and Cloud Storage tools, read-only mode
+> Status: **0.1.1**, on npm as `@wawjs/ai-firebase`. Firestore, Authentication, Realtime Database and Cloud Storage tools, read-only mode
 > and allow lists work and are tested against in-memory fakes of the Admin SDK services. Not yet tried
-> against a real Firebase project or the emulators. Not published to npm.
+> against a real Firebase project or the emulators.
 
 Lets an agent work with a Firebase project: read and write data, manage users and files. It knows no
 project: the agent passes the config, and the project's credentials stay on the agent host. The tools use
@@ -14,7 +14,6 @@ the official [`firebase-admin`](https://github.com/firebase/firebase-admin-node)
 
 ## Install
 
-Not on npm yet. Depend on the repository:
 
 ```bash
 npm install @wawjs/ai-firebase
