@@ -124,6 +124,12 @@ npm test   # builds and runs node --test against in-memory fakes (test/fakes.js)
 To work on it next to an agent, clone it, `npm link` it and link it in the agent
 (see [Build an agent](https://ai.itkamianets.com/docs/build-an-agent)).
 
+## Contributing
+
+Every change ships through a pull request with a changeset. Merging the "chore(release): publish" pull
+request that Changesets opens publishes to npm with provenance. See [CONTRIBUTING.md](CONTRIBUTING.md). For
+coding agents, see [AI.md](AI.md); breaking changes are in [BREAKING.md](BREAKING.md).
+
 ## License
 
 MIT
