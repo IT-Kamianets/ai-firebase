@@ -1,5 +1,11 @@
 # @wawjs/ai-firebase
 
+## 0.1.4
+
+### Patch Changes
+
+- [#5](https://github.com/IT-Kamianets/ai-firebase/pull/5) [`27d72d9`](https://github.com/IT-Kamianets/ai-firebase/commit/27d72d9f2ae22e446a3f678214ec235e34fdcba8) Thanks [@CrackerakiUA](https://github.com/CrackerakiUA)! - Uses `@wawjs/ai-core` 0.5.0, so an agent installs one copy of ai-core and tools get the turn's approver (`context.approve`).
+
 ## 0.1.3
 
 ### Patch Changes
